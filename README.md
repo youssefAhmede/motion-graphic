@@ -13,7 +13,7 @@
 ## المشاهد:
 كثر مشاهد وفريمات لكي لا يمل المشاهد
 ## ستايل الفيديو والشخصيات:
-2D cut-out puppet animation, flat vector art, thick dark outlines, soft cel shading, jointed paper-doll characters, Guanajuato, old Egypt, Bo-Kaap-style houses, warm sepia brown palette, strong vignette, side view, 9:16.
+2D cut-out puppet animation, flat vector art, thick dark outlines, soft cel shading, jointed paper-doll characters, Guanajuato, Bo-Kaap-style houses, warm sepia brown palette, strong vignette, side view, 9:16.
 وتقدر تغير في توقيت المشاهد زي الليل:
 dim cinematic night lighting
 والنهار
